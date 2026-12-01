@@ -580,7 +580,7 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:53Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.braganca@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
@@ -588,7 +588,7 @@
    "url": "https://www.universidade.fm/escola-de-natacao-do-gcvr-participou-no-festival-tabuaco-a-nadar/",
    "source": "Universidade FM",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:42:03Z",
+   "read_at": "2026-12-01T07:26:21Z",
    "names_place": false
   },
   "items": [
@@ -599,7 +599,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -610,7 +610,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -621,7 +621,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -632,7 +632,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -643,7 +643,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -654,7 +654,7 @@
     "source": "Universidade FM",
     "source_site": "https://www.universidade.fm/",
     "feed": "https://www.universidade.fm/feed/",
-    "read_at": "2026-12-01T00:42:03Z",
+    "read_at": "2026-12-01T07:26:21Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -665,7 +665,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -676,7 +676,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -687,7 +687,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -698,7 +698,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -709,7 +709,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": true,
     "date": null
    },
@@ -720,7 +720,7 @@
     "source": "A Voz de Bragança",
     "source_site": "https://avozdebraganca.sapo.pt/",
     "feed": "https://avozdebraganca.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:42:00Z",
+    "read_at": "2026-12-01T07:26:18Z",
     "mentions_place": false,
     "date": null
    }
